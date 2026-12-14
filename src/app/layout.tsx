@@ -19,13 +19,13 @@ const manrope = Manrope({
 
 export const metadata: Metadata = {
   title: {
-    default: "SERENOVA SPA & WELLNESS | Luxury Spa & Wellness Sanctuary",
-    template: "%s | SERENOVA SPA & WELLNESS",
+    default: "Spa Kingdom | Luxury Spa & Wellness Sanctuary",
+    template: "%s | Spa Kingdom",
   },
   description:
-    "Experience exceptional spa therapies, personalised wellness treatments and a peaceful luxury sanctuary for men and women at SERENOVA SPA & WELLNESS.",
+    "Experience exceptional spa therapies, personalised wellness treatments and a peaceful luxury sanctuary for men and women at Spa Kingdom.",
   keywords: [
-    "SERENOVA SPA & WELLNESS",
+    "Spa Kingdom",
     "luxury spa",
     "wellness sanctuary",
     "Swedish massage",
@@ -36,12 +36,12 @@ export const metadata: Metadata = {
     "luxury facial treatments",
   ],
   openGraph: {
-    title: "SERENOVA SPA & WELLNESS | Discover the Art of Relaxation",
+    title: "Spa Kingdom | Discover the Art of Relaxation",
     description:
       "Experience exceptional spa therapies, personalised wellness treatments and a peaceful sanctuary designed to restore your mind, body and soul.",
     type: "website",
     locale: "en_US",
-    siteName: "SERENOVA SPA & WELLNESS",
+    siteName: "Spa Kingdom",
   },
 };
 

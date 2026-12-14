@@ -38,7 +38,7 @@ export function Navbar() {
       <div className="mx-auto max-w-7xl px-5 sm:px-8 flex items-center justify-between gap-4">
         <a
           href="#home"
-          aria-label="SERENOVA SPA & WELLNESS Home"
+          aria-label={`${SITE_CONFIG.brandName} Home`}
           className="focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C49A8A] rounded-sm"
         >
           <BrandLogo variant="light" />

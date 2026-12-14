@@ -23,7 +23,6 @@ export function Reveal({ children, className = "", delayMs = 0 }: RevealProps) {
       "(prefers-reduced-motion: reduce)"
     ).matches;
     if (prefersReduced) {
-      setVisible(true);
       return;
     }
 
@@ -47,7 +46,7 @@ export function Reveal({ children, className = "", delayMs = 0 }: RevealProps) {
     <div
       ref={ref}
       style={{ transitionDelay: `${delayMs}ms` }}
-      className={`transition-all duration-700 ease-out will-change-transform ${
+      className={`transition-all duration-700 ease-out will-change-transform motion-reduce:opacity-100 motion-reduce:translate-y-0 motion-reduce:transition-none ${
         visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-5"
       } ${className}`}
     >

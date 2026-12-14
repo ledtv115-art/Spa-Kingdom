@@ -44,22 +44,24 @@ export interface TestimonialPlaceholder {
 }
 
 export const SITE_CONFIG = {
-  brandName: "SERENOVA SPA & WELLNESS",
-  brandShort: "SERENOVA",
-  brandSub: "SPA & WELLNESS",
+  brandName: "Spa Kingdom",
+  brandShort: "SPA KINGDOM",
+  brandSub: "WELLNESS SANCTUARY",
+  copyrightYear: 2026,
   tagline: "Premium Luxury Spa & Wellness Sanctuary",
   description:
     "Experience exceptional spa therapies, personalised wellness treatments and a peaceful sanctuary designed to restore your mind, body and soul.",
   contact: {
-    phonePlaceholder: "[Phone Number Placeholder]",
+    phonePlaceholder: "+91 80707 03000",
     emailPlaceholder: "[Concierge Email Placeholder]",
-    addressPlaceholder: "[Spa Address, Street & City Placeholder]",
+    addressPlaceholder:
+      "Spa Kingdom, 1706, Link Rd, opposite Preet Palace, Model Town, Ludhiana, Punjab 141002",
     hoursPlaceholder: "[Daily Business Hours Placeholder]",
     /**
      * Leave empty to open WhatsApp with a pre-filled message for recipient selection,
      * or set digits-only international number (e.g. "9198XXXXXXXX") once verified.
      */
-    whatsappNumber: "",
+    whatsappNumber: "918070703000",
   },
   social: {
     instagramHref: "#contact",
@@ -172,7 +174,7 @@ export const TREATMENTS: Treatment[] = [
     ],
     durationPlaceholder: "Duration: [90 / 120 Mins Placeholder]",
     pricePlaceholder: "Rate: [Pricing Placeholder]",
-    image: "/images/hero-spa.jpg",
+    image: "/images/treatment-couple.jpg",
     imageAlt:
       "Private candlelit couples spa suite with side-by-side massage beds in warm ivory and champagne linens",
   },
@@ -329,7 +331,7 @@ export const TESTIMONIALS: TestimonialPlaceholder[] = [
   {
     id: "review-1",
     quotePlaceholder:
-      "\"[Verified Guest Testimonial Placeholder — Share an authentic reflection on the tranquil ambience, attentive consultation, and restorative treatment experience at SERENOVA.]\"",
+      "\"[Verified Guest Testimonial Placeholder — Share an authentic reflection on the tranquil ambience, attentive consultation, and restorative treatment experience at Spa Kingdom.]\"",
     guestPlaceholder: "[Guest Name Placeholder]",
     treatmentPlaceholder: "[Treatment Experienced Placeholder]",
   },

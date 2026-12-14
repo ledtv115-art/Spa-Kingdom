@@ -1,4 +1,5 @@
 import React from "react";
+import { SITE_CONFIG } from "@/lib/site-config";
 
 interface BrandLogoProps {
   variant?: "light" | "dark";
@@ -6,7 +7,7 @@ interface BrandLogoProps {
 }
 
 /**
- * Architectural monogram and editorial wordmark for SERENOVA SPA & WELLNESS.
+ * Architectural monogram and editorial wordmark for Spa Kingdom.
  */
 export function BrandLogo({ variant = "light", className = "" }: BrandLogoProps) {
   const titleColor = variant === "light" ? "text-[#FFFFFF]" : "text-[#14243A]";
@@ -60,12 +61,12 @@ export function BrandLogo({ variant = "light", className = "" }: BrandLogoProps)
         <span
           className={`font-serif text-[1.15rem] sm:text-[1.3rem] font-semibold tracking-[0.22em] ${titleColor}`}
         >
-          SERENOVA
+          {SITE_CONFIG.brandShort}
         </span>
         <span
           className={`font-sans text-[0.58rem] sm:text-[0.62rem] font-medium tracking-[0.34em] mt-1 ${subColor}`}
         >
-          SPA &amp; WELLNESS
+          {SITE_CONFIG.brandSub}
         </span>
       </span>
     </span>
