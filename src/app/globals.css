@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+:root {
+  --midnight: #14243a;
+  --slate-navy: #263b54;
+  --rose-gold: #c49a8a;
+  --rose-gold-hover: #b28675;
+  --champagne: #e9ded4;
+  --ivory: #f8f5f1;
+  --charcoal: #393638;
+  --white: #ffffff;
+}
+
+@theme inline {
+  --color-midnight: var(--midnight);
+  --color-slate-navy: var(--slate-navy);
+  --color-rose-gold: var(--rose-gold);
+  --color-rose-gold-hover: var(--rose-gold-hover);
+  --color-champagne: var(--champagne);
+  --color-ivory: var(--ivory);
+  --color-charcoal: var(--charcoal);
+  --color-white: var(--white);
+
+  --font-serif: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-manrope), system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+}
+
+body {
+  background-color: var(--ivory);
+  color: var(--charcoal);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: var(--rose-gold);
+  color: var(--white);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+.editorial-divider {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(196, 154, 138, 0.45) 50%,
+    transparent 100%
+  );
+}
